@@ -1,0 +1,42 @@
+@font-face {
+	font-family:"cooper-font"; 
+	font-weight: 200; font-style: normal; scr:url ("CooperHewitt-Thin.woff")}
+@font-face {
+	font-family:"cooper-font"; 
+	font-weight: 200; font-style: normal; scr:url ("CooperHewitt-ThinItalic.woff")}
+@font-face {
+	font-family:"cooper-font"; 
+	font-weight: 300; font-style: normal; scr:url ("CooperHewitt-Light.woff")}
+@font-face {
+	font-family:"cooper-font"; 
+	font-weight: 300; font-style: normal; scr:url ("CooperHewitt-LightItalic.woff")}
+@font-face {
+	font-family:"cooper-font"; 
+	font-weight: 700; font-style: normal; scr:url ("CooperHewitt-Bold.woff")}
+@font-face {
+	font-family:"cooper-font"; 
+	font-weight: 700; font-style: normal; scr:url ("CooperHewitt-BoldItalic.woff")}
+@font-face {
+	font-family:"cooper-font"; 
+	font-weight: 400; font-style: normal; scr:url ("CooperHewitt-Book.woff")}
+@font-face {
+	font-family:"cooper-font"; 
+	font-weight: 400; font-style: normal; scr:url ("CooperHewitt-BookItalic.woff")}
+@font-face {
+	font-family:"cooper-font"; 
+	font-weight: 800; font-style: normal; scr:url ("CooperHewitt-Heavy.woff")}
+@font-face {
+	font-family:"cooper-font"; 
+	font-weight: 800; font-style: normal; scr:url ("CooperHewitt-HeavyItalic.woff")}
+@font-face {
+	font-family:"cooper-font"; 
+	font-weight: 500; font-style: normal; scr:url ("CooperHewitt-Medium.woff")}
+@font-face {
+	font-family:"cooper-font"; 
+	font-weight: 500; font-style: normal; scr:url ("CooperHewitt-MediumItalic.woff")}
+@font-face {
+	font-family:"cooper-font"; 
+	font-weight: 600; font-style: normal; scr:url ("CooperHewitt-Semibold.woff")}
+@font-face {
+	font-family:"cooper-font"; 
+	font-weight: 600; font-style: normal; scr:url ("CooperHewitt-SemiboldItalic.woff")}

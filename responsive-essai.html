@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+
+	<style>
+		body {font-family: system-ui;}
+		.row {display: flex; gap: 1rem;}
+		.row > * { flex 1;}
+		.row {max-width: 1200px; margin: auto;}
+
+	/* version mobile */
+
+	@media (max-width: 640px){
+		.row { flex-direction: column; }
+	}
+
+
+	/* VERSION DESKTOP */
+/* 
+	@media ( min-width: 600px ) {
+		.raw {display: flex; gap: 1rem;}
+		.raw > * { flex 1;}
+	} */
+
+
+		/* @media (min-width: 600px) {
+			body {background: pink;}
+		}
+		@media ( max-width: 500px ) {
+			body {color: magenta;}
+		} */
+
+	
+	</style>
+
+</head>
+<body>
+
+
+	<div class="row">
+		<div>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus quas voluptates amet provident neque repellat, laborum nihil quisquam laudantium, iusto voluptatem suscipit repellendus esse quidem odit porro. Fugit, omnis distinctio.</div>
+		<div>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Blanditiis iusto vel ut magnam, deleniti culpa. Labore sint reprehenderit, esse vero magni corrupti incidunt fugiat tempore obcaecati, provident accusantium, est maxime!</div>
+	</div>
+
+	
+</body>
+</html>
