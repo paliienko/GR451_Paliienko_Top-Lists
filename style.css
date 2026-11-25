@@ -8,3 +8,19 @@
 body {
 	font-family: system-ui;
 }
+img {max-width: 100%;}
+
+.grid-boxes {
+
+		display: grid;
+		grid-template-columns:
+			repeat(auto-fill,
+				minmax(
+				min(15rem, 100%), 1fr
+				)
+			)
+		;
+		grid-auto-rows: 1fr;
+		gap: 2rem;
+
+}
