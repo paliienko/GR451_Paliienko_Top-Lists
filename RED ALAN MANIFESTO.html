@@ -7,30 +7,71 @@
 	<link rel="stylesheet" href="style.css">
 
 	
+	<link rel="stylesheet" href="nudles-font/nudles-font.css">
+
+	<style>
+		body {
+			font-family: "nudles-font", sans-serif;
+			padding: 1rem;
+		}
+		h1, h2 {
+			font-weight: 400;
+			text-align: center;
+		}
+		h1 { font-size: 3rem; }
+
+		ol {
+			display: grid;
+			grid-template-columns: repeat(6, 1fr);
+			gap: 5px;
+			background: black;
+			border: 5px solid black;
+			margin: 2rem;
+			list-style-position: inside;
+		}
+		li {
+			grid-column: span 2;
+			background: white;
+			padding: 1rem;
+			font-size: 1.4rem;
+		}
+		li:hover { background: rgb(0, 0, 0); color: white; }
+
+		/* BIG boxes */
+		li:nth-child(1), li:nth-child(7) { grid-column: span 4; }
+		li:nth-child(8), li:nth-child(9) { grid-column: span 3; }
+		li:nth-child(10) { grid-column: span 6; font-size: 2rem; }
+
+		/* PHONE */
+		@media (max-width: 600px) {
+			ol { display: block; }
+			li { border-bottom: 5px solid black; }
+		}
+	</style>
+
 </head>
 <body>
 	
 	<h1>RED ALAN MANIFESTO</h1>
 	<h2>We the undersigned believe</h2>
 
-<ul>
+<ol>
 
 <li>Nothing in Art is New or Old fashioned, only Good or Bad</li>
 <li>Failed paintings to be sent to DISASTER zones to be used to make tents</li>
 <li>Bad Sculpture should be installed outside companies guilty of FINANCIAL IRREGULARITIES</li>
 <li>POPULAR art will be displayed above head height so we can see it</li>
 <li>Videos should be no longer than 10 minutes, comfy seating must be provided</li>
-<li>An artist's BIGGEST work is very VERY rarely their BEST</li>
 <li>HALF of R.A.s must wear DRESSES</li>
+<li>An artist's BIGGEST work is very VERY rarely their BEST</li>
 <li>Artists are NOT philosophers, comedians, politicians, priests etc. They will be JUDGED on their ART</li>
 <li>Special REMEDIAL help should be given to POSH people to help them become artists</li>
 <li>We must DARE to make that difficult first Mark on the BLANK CANVAS of the FUTURE</li>
 
-</ul>
+</ol>
 
-<h1>MY FAVOURITE ARTWORK IS THE NEXT ONE I MAKE
-
-YOU sign here ↓ ……</h1>
+<h2>MY FAVOURITE ARTWORK IS THE NEXT ONE I MAKE</h2>
+<h2>YOU sign here ↓ ……</h2>
 
 
 
